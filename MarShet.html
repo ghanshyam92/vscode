@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var name = prompt("Enter your name:");
+        var rollNumber = prompt("Enter your roll number:");
+        var className = prompt("Enter your class:");
+        var mathMarks = prompt("Enter your math marks:");
+        var phyMarks = prompt("Enter your physics marks:");
+        var chemMarks = prompt("Enter your chemistry marks:");
+        var totalMarks = parseInt(mathMarks) + parseInt(phyMarks) + parseInt(chemMarks);
+        var percentage = (totalMarks / 300) * 100;
+        document.write("<h1>Mark Sheet</h1>");
+        document.write("<p>Name: " + name + "</p>");
+        document.write("<p>Roll Number: " + rollNumber + "</p>");
+        document.write("<p>Class: " + className + "</p>");
+        document.write("<p>Math Marks: " + mathMarks + "</p>");
+        document.write("<p>Physics Marks: " + phyMarks + "</p>")
+        document.write("<p>Chemistry Marks: " + chemMarks + "</p>");
+        document.write("<p>Total Marks: " + totalMarks + "</p>");
+    </script>
+</head>
+<body>
+      
+</body>
+</html>

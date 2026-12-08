@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="num" placeholder=" Enter Number ">
+    <br>
+    <input type="text" id="num2" placeholder=" Enter Number ">
+    <br>
+    <input type="button" value="Add" onclick="addNumbers()">
+        <input type="button" value="Subtract" onclick="subtractNumbers()">
+        <input type="button" value="Multiply" onclick="multiplyNumbers()">
+            <input type="button" value="Divide" onclick="divideNumbers()">
+
+    <h1 id="result"></h1>
+
+
+    <script>
+        function addNumbers() {
+            var num = document.getElementById("num").value;
+            var num2 = document.getElementById("num2").value;
+            var result = parseInt(num) + parseInt(num2);
+            document.getElementById("result").innerHTML = "The sum of " + num + " and " + num2 + " is: " + result;
+        }
+
+        function subtractNumbers() {
+            var num = document.getElementById("num").value;
+            var num2 = document.getElementById("num2").value;
+            var result = parseInt(num) - parseInt(num2);
+            document.getElementById("result").innerHTML = "The difference of " + num + " and " + num2 + " is: " + result;
+        }
+
+        function multiplyNumbers() {
+            var num = document.getElementById("num").value;
+            var num2 = document.getElementById("num2").value;
+            var result = parseInt(num) * parseInt(num2);
+            document.getElementById("result").innerHTML = "The product of " + num + " and " + num2 + " is: " + result;
+        }
+
+        function divideNumbers() {
+            var num = document.getElementById("num").value;
+            var num2 = document.getElementById("num2").value;
+            var result = parseInt(num) / parseInt(num2);
+            document.getElementById("result").innerHTML = "The quotient of " + num + " and " + num2 + " is: " + result;
+        }
+    </script>
+</body>
+</html>

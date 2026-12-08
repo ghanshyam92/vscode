@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        //fuction  without parameter
+        function msg(){
+            document.write("Hello, this is a message from the function!"+"<br>");
+        }
+        msg();
+        //function with parameter
+        function greet(name){
+            document.write("Hello, " + name + "! Welcome to JavaScript functions." +"<br>");
+        }       
+        greet("Ghanshyam");
+
+        //function with return value
+        function add(a, b){
+            return a + b;
+        }   
+        //document.write("Sum: " + add(5, 10));
+        var result = add(5, 10);
+        document.write("Sum: " + result);
+
+
+
+    </script>
+</head>
+<body>
+     <input type="button" value="Click Me" onclick="msg()">
+        <input type="button" value="Click Me" onclick="greet('Ghanshyam')">
+        <input type="button" value="Click Me" onclick="document.write(add(5, 10))">
+</body>
+</html>

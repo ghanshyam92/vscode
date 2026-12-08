@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="num" placeholder=" Enter Number ">
+    <br>
+    <input type="button" value="Display Square" onclick="displaySquare()">
+    <h1 id="square"></h1>
+    <h1 id="qube"></h1>
+
+    <script>
+    function displaySquare() {
+          var num = document.getElementById("num").value;
+          var element = document.getElementById("square");
+          var element2 = document.getElementById("qube");
+    
+         element.innerHTML = "Square: " + num * num;
+         element2.innerHTML = "Qube: " + num * num * num;
+    
+         
+     }
+    </script>
+</body>
+</html>

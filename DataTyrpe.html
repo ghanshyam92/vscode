@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        // //primitive data type
+        // var name = "ghanshyam";
+        // var age = 25;
+        // var isStudent = true;
+        // var score = null;
+
+
+        //type of operator
+        // //unary operator->single operand
+        //  var num = 5;
+        //  num++; // num = num + 1
+        //     num--; // num = num - 1
+        //     document.write("Value of num: " + num + "<br>");
+
+        // //binary operator->two operand
+        //     var a = 10;
+        //     var b = 5;
+        //     var sum = a + b;
+        //     document.write("Sum: " + sum + "<br>");
+        // //ternary operator->three operand
+        // var age = 18;
+        // var result = (age >= 18) ? "You are an adult." : "You are a minor.";
+        // document.write(result + "<br>");
+
+        //category of operator
+        //arithmetic operator-> +, -, *, /, %
+
+        // var a = 10;
+        // var b = 5;
+        // var sum = a + b;
+        // var difference = a - b;
+        // var product = a * b;
+        // var quotient = a / b;
+        // var remainder = a % b;
+
+        // document.write("Sum: " + sum + "<br>");
+        // document.write("Difference: " + difference + "<br>");
+        // document.write("Product: " + product + "<br>");
+        // document.write("Quotient: " + quotient + "<br>");
+        // document.write("Remainder: " + remainder + "<br>");
+
+        //assignment operator-> =, +=, -=, *=, /=
+        // var x = 10;
+        // x += 5; // x = x + 5
+        // x -= 3; // x = x - 3   
+        // x *= 2; // x = x * 2
+        // x /= 4; // x = x / 4
+        // document.write("Value of x: " + x + "<br>");
+
+        //comparison operator-> ==, ===, !=, !==, >, <, >=, <=
+        // var p = 10;
+        // var q = "10";
+        // document.write("p == q: " + (p == q) + "<br>"); // true
+        // document.write("p === q: " + (p === q) + "<br>"); // false
+        // document.write("p != q: " + (p != q) + "<br>"); // false
+        // document.write("p !== q: " + (p !== q) + "<br>"); // true
+        // document.write("p > 5: " + (p > 5) + "<br>"); // true
+        // document.write("p < 15: " + (p < 15) + "<br>"); // true
+        // document.write("p >= 10: " + (p >= 10) + "<br>"); // true
+        // document.write("p <= 20: " + (p <= 20) + "<br>"); // true
+        //logical operator-> &&, ||, !
+        // var r = true;
+        // var s = false;
+        // document.write("r && s: " + (r && s) + "<br>"); // false
+        // document.write("r || s: " + (r || s) + "<br>"); // true
+        // document.write("!r: " + (!r) + "<br>"); // false 
+
+        //Bitwise operator-> &, |, ^, ~, <<, >>, >>>
+        // var m = 5; // 0101 in binary
+        // var n = 3; // 0011 in binary
+        // document.write("m & n: " + (m & n) + "<br>"); // 1 (0001 in binary)
+        // document.write("m | n: " + (m | n) + "<br>"); // 7 (0111 in binary)
+        // document.write("m ^ n: " + (m ^ n) + "<br>"); // 6 (0110 in binary)
+        // document.write("~m: " + (~m) + "<br>"); // -6 (1010 in binary)
+        // document.write("m << 1: " + (m << 1) + "<br>"); // 10 (1010 in binary)
+        // document.write("m >> 1: " + (m >> 1) + "<br>"); // 2 (0010 in binary)
+        // document.write("m >>> 1: " + (m >>> 1) + "<br>"); // 2 (0010 in binary)
+//typeof operator
+        // var c = 5;
+        // document.write(typeof c + "<br>"); // number
+        // var d = "Hello";
+        // document.write(typeof d + "<br>"); // string
+        // var e = true;
+        // document.write(typeof e + "<br>"); // boolean
+        // var f = null;
+        // document.write(typeof f + "<br>"); // object
+        // var g;
+        // document.write(typeof g + "<br>"); // undefined
+
+
+
+
+        //DECIGEN MAKING
+        //if else statement
+        // var age = prompt("Enter your age:");
+        // if (age >= 18) {
+        //     document.write("You are eligible to vote.");
+        // } else {
+        //     document.write("You are not eligible to vote.");
+        // }
+        // // if else if
+        // if (age >= 13) {
+        //     document.write("You are a teenager.");
+        // } else if (age >= 18) {
+        //     document.write("You are an adult.");
+        // } else {
+        //     document.write("You are a child.");
+        // }
+
+         //nested if statement
+        //  var x=30;
+        //  var y=20;
+        //     if(x>y){
+        //         if(x>10){
+        //             document.write("x is greater than y and x is greater than 10");
+        //         }else{
+        //             document.write("x is greater than y but x is not greater than 10");
+        //         }
+        //     }else{
+        //         document.write("x is not greater than y");
+        //     }
+ 
+         //LOGIN PAGE
+        
+        //  var username = prompt("Enter your username:");
+        //  var passwor   = prompt("Enter your password:");
+        //     if(username != "" && password != ""){
+        //         if(username == "admin" && password == "1234"){
+        //             alert("Login successful!");
+        //             window.location.href = "http://www.google.com"; // Redirect to welcome page
+        //         }else{
+        //             alert("Invalid username or password.");
+        //         }
+        //     }else{
+        //         alert("Please enter username and password.");  
+        //     }
+
+            //switch statement
+             var day = prompt("Enter a day of the week:");
+            switch(day.toLowerCase()){
+                case "monday":
+                    document.write("Today is Monday.");
+                    break;
+                case "tuesday":
+                    document.write("Today is Tuesday.");
+                    break;
+                case "wednesday":
+                    document.write("Today is Wednesday.");
+                    break;
+                case "thursday":
+                    document.write("Today is Thursday.");
+                    break;
+                case "friday":
+                    document.write("Today is Friday.");
+                    break;
+                case "saturday":
+                    document.write("Today is Saturday.");
+                    break;
+                case "sunday":
+                    document.write("Today is Sunday.");
+                    break;
+                default:
+                    document.write("Invalid day entered.");
+            }
+                  
+    </script>
+</head>
+
+<body>
+
+
+</body>
+
+</html>

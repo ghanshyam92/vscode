@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Built-in Functions in JavaScript</h1>
+    <script>
+        //alert() function
+       // alert("This is an alert message!");// Displays an alert dialog with the specified message.
+        
+       
+       //confirm() function
+      //var userResponse = confirm("Do you want to proceed?"); // Displays a confirmation dialog with OK and Cancel buttons.
+         
+        //prompt() function
+      //var userInput = prompt("Please enter your name:"); // Displays a prompt dialog that asks the user for input and returns the input as a string.
+      //document.write("User Response: " + userResponse + "<br>"); // Writes the
+        
+        //parseInt() function
+        // var num1 = prompt("Enter first number:");
+        // var num2 = prompt("Enter second number:");  
+        // var sum = parseInt(num1) + parseInt(num2); // Converts the input strings to integers and adds them together.
+        // document.write("Sum: " + sum + "<br>");
+        
+        
+        //parseFloat() function
+        // var num3 = prompt("Enter first decimal number:");     
+        // var num4 = prompt("Enter second decimal number:");
+        // var sumDecimal = parseFloat(num3) + parseFloat(num4); // Converts the input strings to floating-point numbers and adds them together.
+        // document.write("Sum of decimal numbers: " + sumDecimal + "<br>");
+       
+       
+        // //isNaN() function
+        // var value = prompt("Enter a value to check if it's a number:");
+        // if(isNaN(value)){ // Checks if the value is Not-a-Number (NaN).
+        //     document.write("The value is not a number.");
+        // }else{
+        //     document.write("The value is a number.");
+        // }
+        // document.write( isNaN("WIOJOOOOCN") + "<br>"); // Outputs true if the value is NaN, otherwise false.
+
+        //eval() function
+        //  var expression = prompt("Enter a mathematical expression (e.g., 2 + 3 * 4):");
+        //     var result = eval(expression); // Evaluates the string as a JavaScript expression and returns the result.
+        //     document.write("Result of the expression: " + result);
+        
+        //     var us=eval("2 + 3 * 4"); // Evaluates the string as a JavaScript expression and returns the result.
+        //    alert("Result of the expression: " + us);
+
+
+
+        //    //isFinite() function
+        //    var value1 = prompt("Enter a value to check if it's finite:");      
+        //       if(isFinite(value1)){ // Checks if the value is a finite number.
+        //         document.write("The value is finite.");
+        //     }else{
+        //         document.write("The value is not finite.");
+        //     }
+
+        // //encodeURI() function
+        //  var url = prompt("Enter a URL to encode:");  
+        //     var encodedURL = encodeURI(url); // Encodes a URI by replacing certain characters with their UTF-8 encoding.
+        //     document.write("Encoded URL: " + encodedURL);
+
+        //decodeURI() function
+        // var encodedURL = prompt("Enter an encoded URL to decode:");
+        // var decodedURL = decodeURI(encodedURL); // Decodes an encoded URI.
+        // document.write("Decoded URL: " + decodedURL);
+        
+        // //setTimeout() function
+        //  function sayHell(){
+        //     document.write("Hello, World!"); // Writes "Hello, World!" to the document after a delay.
+        // }
+        // setTimeout(sayHell, 2000); // Calls the sayHello function after a delay of 2000 milliseconds (2 seconds).
+
+    //  
+      //  setInterval() function
+            function showTime(){
+                var currentTime = new Date(); // Gets the current date and time.
+                document.write("Current Time: " + currentTime.toLocaleTimeString() + "<br>"); // Writes the current time to the document.
+            }
+            setInterval(showTime, 1000); // Calls the showTime function every 1000 milliseconds (1 second).
+
+            //clearInterval() function
+             var intervalId = setInterval(showTime, 1000); // Starts the interval
+                // To stop the interval after 10 seconds
+                setTimeout(function() {
+                    clearInterval(intervalId); // Stops the interval
+                    document.write("Interval stopped.");
+                }, 10000); // Stops the interval after 10000 milliseconds (10 seconds)
+    //Date() function
+         var currentDate = new Date(); // Creates a new Date object with the current date and time.
+         document.write("Current Date and Time: " + currentDate); // Writes the current date and time to the document.
+
+         //Math() function
+            var num5 = 4.7;
+            document.write("Rounded value: " + Math.round(num5) + "<br>"); // Rounds the number to the nearest integer.
+            document.write("Ceiling value: " + Math.ceil(num5) + "<br>"); // Rounds the number up to the nearest integer.
+            document.write("Floor value: " + Math.floor(num5) + "<br>"); // Rounds the number down to the nearest integer.
+            document.write("Square root: " + Math.sqrt(num5) + "<br>"); // Calculates the square root of the number.
+            document.write("Random number between 0 and 1: " + Math.random() + "<br>"); // Generates a random number between 0 (inclusive) and 1 (exclusive).
+            document.write("Random number between 0 and 10: " + Math.floor(Math.random() * 10) + "<br>"); // Generates a random integer between 0 and 9.
+            document.write("Absolute value: " + Math.abs(-5) + "<br>"); // Calculates the absolute value of the number.
+            document.write("Power: " + Math.pow(2, 3) + "<br>"); // Calculates 2 raised to the power of 3 (2^3).        
+
+
+            
+</script>
+</body>
+</html>

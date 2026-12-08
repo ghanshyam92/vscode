@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var p= parseInt(prompt("Enter the price of the car:"));
+
+         var car =new Object();
+         car.make = "Ford"; 
+         car.model = "Mustang";
+         car.year = 1969;
+         car.price = p;
+        document.write(car.make + " " + car.model + " " + car.year + " " + car.price + "<br>");
+         car.discount = function() {
+            var amount = car.price-5000;
+             document.write("The discounted price is: " + amount);
+         };
+        document.write(car.make+  car.price);
+        car.discount();
+        
+//creating an object using object diffrent way
+        var bike={
+            make:"Honda",
+            model:"CBR",
+            year:2020,
+            price:15000,
+            discount:function(){
+                var amount = bike.price-2000;
+                document.write("The discounted price is: " + amount);
+            }
+        }
+        document.write(bike.make + " " + bike.model + " " + bike.year + " " + bike.price + "<br>");
+        bike.discount();
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

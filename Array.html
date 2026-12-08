@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    //    // var arr = [10, 20, 30, 40, 50];
+    //     var arr=new Array(10, 20, 30, 40, 50); // Creating an array using the Array constructor
+    //     document.write("Original array: " + arr + "<br>");
+    //     // Accessing array elements
+    //     document.write("First element: " + arr[0] + "<br>"); // Accessing the first element of the array (index 0)
+    //     document.write("Third element: " + arr[2] + "<br>"); //
+    //     // Modifying array elements
+    //     arr[1] = 25; // Modifying the second element of the array (
+    //     document.write("Modified array: " + arr + "<br>");
+    //     // Array length
+    //     document.write("Array length: " + arr.length + "<br>"); // Getting the length of the array
+    //     // Adding elements to the array
+    //     arr.push(60); // Adding an element to the end of the array
+    //     document.write("Array with new element: " + arr + "<br>");
+    //     // Removing the last element from the array
+    //     arr.pop(); // Removing the last element from the array  
+    //     document.write("Array after removing last element: " + arr + "<br>");
+    //     // Iterating through the array
+    //     document.write("Array elements: <br>");
+    //     for(var i = 0; i < arr.length; i++){
+    //         document.write(arr[i] + "<br>"); // Accessing each element of the array using a loop
+    //     }
+
+
+
+        // var fruits = new array(5); // Creating an array of length 5 using the Array constructor
+        // fruits[0] = "Apple";    
+        // fruits[1] = "Banana";
+        // fruits[2] = "Orange";
+        // fruits[3] = "Grapes";
+        // fruits[4] = "Mango";
+        // document.write("Fruits array: " + fruits + "<br>");
+        // document.write("First fruit: " + fruits[0] + "<br>"); // Accessing the first element of the fruits array
+        // document.write("Fruits array length: " + fruits.length + "<br>"); //
+        // fruits.push("Pineapple"); // Adding a new fruit to the end of the fruits array
+        // document.write("Fruits array after adding new fruit: " + fruits + "<br>");  
+        // fruits.pop(); // Removing the last fruit from the fruits array
+        // document.write("Fruits array after removing last fruit: " + fruits + "<br>");
+        // document.write("Fruits array elements: <br>");  
+        // for(var j = 0; j < fruits.length; j++){
+        //     document.write(fruits[j] + "<br>"); // Accessing each fruit in the fruits array using a loop
+        // }
+      
+        
+        //USER GIVE INPUT
+    //    var   game =new Array(3); // Creating an array of length 3 using the Array constructor
+    //     for(var k = 0; k < game.length; k++){
+    //         game[k] = prompt("Enter a game name:"); // Prompting the user to enter a game name and storing it in the array
+    //     }
+     
+     
+    //     for(var m = 0; m < game.length; m++){
+    //         document.write(game[m] + "<br>"); // Accessing each game in the games array using a loop
+    //     }
+
+
+        //array methods
+        var numbers = [10, 20, 30, 40, 50];
+        document.write("Original array: " + numbers + "<br>");
+        numbers.reverse(); // Reversing the order of the elements in the array  
+        document.write("Reversed array: " + numbers + "<br>");
+        numbers.sort(); // Sorting the elements of the array in ascending order
+        
+        document.write("Sorted array: " + numbers + "<br>");
+        numbers.sort(function(a, b){ // Sorting the elements of the array in descending order using a custom compare function
+            return b - a;
+        }); 
+        document.write("Sorted array in descending order: " + numbers + "<br>");
+
+       // join() method
+        var joinedString = numbers.join("- "); // Joining the elements of the array into a string   
+        document.write("Joined string: " + joinedString + "<br>");
+       //sclice() method
+        var slicedArray = numbers.slice(1, 4); // Extracting a portion of the array from index 1 to index 3 (4 is not included)
+        document.write("Sliced array: " + slicedArray + "<br>");
+
+        
+
+         var numbers2 = [5, 15, 25, 35, 45];
+         var combinedArray = numbers.concat(numbers2); // Combining two arrays into one using the concat
+            document.write("Combined array: " + combinedArray + "<br>");
+
+         
+
+            //Two-dimensional array
+            var matrix = [
+                [1, 2, 3],
+                [4, 5, 6],
+                [7, 8, 9]
+            ];
+            document.write("Two-dimensional array: <br>");
+            for(var i = 0; i < matrix.length; i++){
+                document.write(matrix[i] ); // Accessing each row of the two-dimensional array
+            }
+               document.write("<br><br>");
+                document.write("Elements of the two-dimensional array: <br>");          
+            for(var j = 0; j < matrix.length; j++){
+                for(var k = 0; k < matrix[j].length; k++){
+                    document.write(matrix[j][k] + " "); // Accessing each element of the two-dimensional array using nested loops
+                }
+                document.write("<br>"); // Adding a line break after each row
+            }   
+
+            //multidimensional array
+            // multidimensional array to store information 
+            var people =new Array(2); // Creating a multidimensional array using the Array constructor
+            people[0] = ["ghanshyam", "kllj", 30]; // Adding a person's information to the first row of the multidimensional array
+            people[1] = ["Rahul", "lkkjlj", 25]; // Adding a person's information to the second row of the multidimensional array
+            document.write("Multidimensional array: <br>");
+            for(var m = 0; m < people.length; m++){
+                document.write(people[m] + "<br>"); // Accessing each person's information in the multidimensional array
+            }
+             document.write("<br><br>");
+            document.write("Elements of the multidimensional array: <br>");
+            for(var n = 0; n < people.length; n++){     
+                for(var p = 0; p < people[n].length; p++){
+                    document.write(people[n][p] + " "); // Accessing each element of the multidimensional array using nested loops
+                }
+                document.write("<br>"); // Adding a line break after each person's information
+            }
+
+
+            //Create a table using a two-dimensional array
+            var numbers3 = prompt("Enter numbers separated by commas:").split(","); // Prompting the user to enter numbers and splitting the input into an array
+             var result;
+             for(var q = 0; q <=10; q++){
+                result = numbers3*q;
+                document.write(numbers3 + " x " + q + " = " + result + "<br>"); // Displaying the multiplication table for the entered numbers
+             } 
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

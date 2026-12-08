@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="parem">
+        The Document Object Model (DOM) is a programming interface for web documents. It represents the structure of a document as a tree of objects, allowing developers to manipulate and interact with the content and structure of a webpage dynamically. The DOM provides methods and properties to access and modify elements, attributes, and styles of a webpage, enabling developers to create interactive and dynamic web applications. With the DOM, you can add, remove, or change elements on a webpage without needing to reload the entire page, making it an essential part of modern web development.
+    </p>
+     <input type="button" value="Change Text" onclick="changeText()">
+
+    
+    <script>
+     function changeText(){
+        var elements=  document.getElementById("parem");
+        elements.innerHTML="Hello, World!";
+        elements.style.color="red";
+        elements.style.fontSize="20px";
+
+
+     }
+           
+
+    </script>
+</body>
+</html>

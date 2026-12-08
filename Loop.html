@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //loop
+        for(var i = 1; i <= 5; i++){
+            document.write(" for Iteration: " + i + "<br>");
+        }
+
+         var j = 1; 
+        while(j <= 5){
+            document.write(" while Iteration: " + j + "<br>");
+            j++;    
+
+        }
+            var k = 1;
+        do{
+            document.write(" do-while Iteration: " + k + "<br>");
+            k++;
+        }while(k <= 5);
+           
+        //nested loop
+        for(var m = 1; m <= 3; m++){
+            document.write("Outer Loop: m = " + m + "<br>");
+            for(var n = 1; n <= 2; n++){
+                document.write("Nested Loop: m = " + m + ", n = " + n + "<br>");
+            }
+        }
+
+        //break statement
+        document.write("<br>Using break statement:<br>");
+        for(var p = 1; p <= 10; p++){
+            if(p == 5){
+                break; // Exit the loop when p is 5
+            }
+            document.write("Break Loop: p = " + p + "<br>");
+        }
+        //continue statement
+        document.write("<br>Using continue statement:<br>");    
+        for(var q = 1; q <= 10; q++){
+            if(q % 2 == 0){
+                continue; // Skip even numbers
+            }
+            document.write("Continue Loop: q = " + q + "<br>");
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
